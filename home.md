@@ -16,7 +16,7 @@ The Vertical Slide Plugin is a WordPress plugin designed to create sliders on th
 To install the Vertical Slide Plugin, follow these steps:
 
 1. Clone the ucf-vertical-slide-plugin [repo](https://github.com/UCF/ucf-vertical-slide-plugin) into your local development environment, within your WordPress installation's plugins/ directory: git clone https://github.com/UCF/ucf-vertical-slide-plugin.git
-2. Cd into the new ucf-vertical-slide-plugin directory, and run npm install to install required packages for development into node_modules/ within the repo
+2. Cd into the new ucf-vertical-slide-plugin directory, and run 'npm install' to install required packages for development into node_modules/ within the repo
 3. Ensure that ACF Pro plugin is installed and activated.
 4. If you haven't already done so, create a new WordPress site on your development environment to test this plugin against, and [install and activate all plugin dependencies](https://github.com/UCF/ucf-vertical-slide-plugin/wiki/Installation#installation-requirements).
 5. Activate this plugin on your development WordPress site.
