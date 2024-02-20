@@ -2,13 +2,13 @@
 Welcome to the Vertical Slide Plugin Wiki! This space provides documentation and guidance on using the Vertical Slide Plugin for WordPress.
 
 ## Table of Contents
-* [Introduction](https://github.com/UCF/ucf-vertical-slide-plugin/wiki/Vertical-Slide-Plugin-Wiki#user-content-introduction)
-* [Installation](https://github.com/UCF/ucf-vertical-slide-plugin/wiki/Vertical-Slide-Plugin-Wiki#user-content-installation)
-* [Usage](https://github.com/UCF/ucf-vertical-slide-plugin/wiki/Vertical-Slide-Plugin-Wiki#user-content-usage)
+* [Introduction](https://github.com/UCF/home/wiki/Vertical-Slide-Plugin-Wiki#user-content-introduction)
+* [Installation](https://github.com/UCF/home/wiki/Vertical-Slide-Plugin-Wiki#user-content-installation)
+* [Usage](https://github.com/UCF/home/wiki/Vertical-Slide-Plugin-Wiki#user-content-usage)
    + Creating Sliders
    + Displaying Sliders
-* [UI Behavior](https://github.com/UCF/ucf-vertical-slide-plugin/wiki/Vertical-Slide-Plugin-Wiki#ui-behavior)
-* [Support and Contributions](https://github.com/UCF/ucf-vertical-slide-plugin/wiki/Vertical-Slide-Plugin-Wiki#support-and-contributions)
+* [UI Behavior](https://github.com/UCF/home/wiki/Vertical-Slide-Plugin-Wiki#ui-behavior)
+* [Support and Contributions](https://github.com/UCF/home/wiki/Vertical-Slide-Plugin-Wiki#support-and-contributions)
 ## Introduction
 The Vertical Slide Plugin is a WordPress plugin designed to create sliders on the frontend of your website. It offers a custom post type feature for easy slider management and integrates seamlessly with Advanced Custom Fields Pro (ACF Pro) for enhanced functionality.
 
