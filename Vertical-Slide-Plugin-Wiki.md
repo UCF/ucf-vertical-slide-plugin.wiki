@@ -5,8 +5,8 @@ Welcome to the Vertical Slide Plugin Wiki! This space provides documentation and
 * [Introduction](https://github.com/UCF/ucf-vertical-slide-plugin/wiki/Vertical-Slide-Plugin-Wiki#user-content-introduction)
 * [Installation](https://github.com/UCF/ucf-vertical-slide-plugin/wiki/Vertical-Slide-Plugin-Wiki#user-content-installation)
 * [Usage](https://github.com/UCF/ucf-vertical-slide-plugin/wiki/Vertical-Slide-Plugin-Wiki#user-content-usage)
-* [Creating Sliders](https://github.com/UCF/ucf-vertical-slide-plugin/wiki/Vertical-Slide-Plugin-Wiki#user-content-creating)
-* [Displaying Sliders](https://github.com/UCF/ucf-vertical-slide-plugin/wiki/Vertical-Slide-Plugin-Wiki#user-content-displaying)
+   + Creating Sliders
+   + Displaying Sliders
 * [UI Behavior](https://github.com/UCF/ucf-vertical-slide-plugin/wiki/Vertical-Slide-Plugin-Wiki#ui-behavior)
 * [Support and Contributions](https://github.com/UCF/ucf-vertical-slide-plugin/wiki/Vertical-Slide-Plugin-Wiki#support-and-contributions)
 ## Introduction
