@@ -24,10 +24,11 @@ To create sliders using the Vertical Slide Plugin, follow these steps:
 
 1. Navigate to the "Vertical Sliders" section in your WordPress dashboard.
 2. Add new sliders and fill out the fields for Image, Title, Subtitle, and Description.
+
 Displaying Sliders
 To display sliders on your website, use the provided shortcode [ucf_vertical_slide] with either the slider's slug or ID. The format for using the shortcode is as follows:
 
-[ucf_vertical_slide slug="title of slider"] or [ucf_vertical_slide id="post-id"]
+* [ucf_vertical_slide slug="title of slider"] or [ucf_vertical_slide id="post-id"]
 ## UI Behavior
 The Vertical Slide Plugin features intuitive UI behavior:
 
