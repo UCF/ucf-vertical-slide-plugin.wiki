@@ -22,8 +22,8 @@ Ensure that ACF Pro is installed and activated.
 Creating Sliders
 To create sliders using the Vertical Slide Plugin, follow these steps:
 
-Navigate to the "Vertical Sliders" section in your WordPress dashboard.
-Add new sliders and fill out the fields for Image, Title, Subtitle, and Description.
+1. Navigate to the "Vertical Sliders" section in your WordPress dashboard.
+2. Add new sliders and fill out the fields for Image, Title, Subtitle, and Description.
 Displaying Sliders
 To display sliders on your website, use the provided shortcode [ucf_vertical_slide] with either the slider's slug or ID. The format for using the shortcode is as follows:
 
