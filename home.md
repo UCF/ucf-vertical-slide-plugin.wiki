@@ -1,5 +1,5 @@
 # Vertical Slide Plugin Wiki
-Welcome to the Vertical Slide Plugin Wiki! This space provides documentation and guidance on using the Vertical Slide Plugin for WordPress.
+Welcome to the [Vertical Slide Plugin] (https://github.com/UCF/ucf-vertical-slide-plugin) Wiki! This space provides documentation and guidance on using the Vertical Slide Plugin for WordPress.
 
 ## Table of Contents
 * [Introduction](https://github.com/UCF/ucf-vertical-slide-plugin/wiki#user-content-introduction)
@@ -15,9 +15,10 @@ The Vertical Slide Plugin is a WordPress plugin designed to create sliders on th
 ## Installation
 To install the Vertical Slide Plugin, follow these steps:
 
-Download the plugin zip file.
-Upload and activate the plugin through the WordPress dashboard.
-Ensure that ACF Pro is installed and activated.
+* [Download](https://github.com/UCF/ucf-vertical-slide-plugin/archive/refs/heads/main.zip) the plugin zip file.
+* Upload and activate the plugin through the WordPress dashboard.
+* Ensure that ACF Pro is installed and activated.
+* Follow the [instruction here](https://github.com/UCF/ucf-vertical-slide-plugin#user-content-instructions)
 ## Usage
 Creating Sliders
 To create sliders using the Vertical Slide Plugin, follow these steps:
