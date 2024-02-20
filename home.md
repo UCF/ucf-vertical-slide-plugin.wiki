@@ -38,8 +38,9 @@ To display sliders on your website, use the provided shortcode [ucf_vertical_sli
 ## UI Behavior
 The Vertical Slide Plugin features intuitive UI behavior:
 
-Disables browser scrolling when the mouse pointer enters the slider section.
-Allows sliding to the next slide without enabling browser scrolling until the end slide is reached.
-Slide navigation via keyboard (Up and Down keys) or touch swipe gestures (up and down).
-Support and Contributions
+* Disables browser scrolling when the mouse pointer enters the slider section.
+* Allows sliding to the next slide without enabling browser scrolling until the end slide is reached.
+* Slide navigation via keyboard (Up and Down keys) or touch swipe gestures (up and down).
+
+## Support and Contributions
 For support, issues, or inquiries, please submit a GitHub issue or contact our support team. Contributions to the development of the Vertical Slide Plugin are welcome! Feel free to fork this repository and submit pull requests.Welcome to the ucf-vertical-slide-plugin wiki!
