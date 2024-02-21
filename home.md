@@ -1,12 +1,12 @@
 # Vertical Slide Plugin Wiki
-Welcome to the [Vertical Slide Plugin] (https://github.com/UCF/ucf-vertical-slide-plugin) Wiki! This space provides documentation and guidance on using the Vertical Slide Plugin for WordPress.
+Welcome to the [Vertical Slide Plugin](https://github.com/UCF/ucf-vertical-slide-plugin) Wiki! This space provides documentation and guidance on using the Vertical Slide Plugin for WordPress.
 
 ## Table of Contents
 * [Introduction](https://github.com/UCF/ucf-vertical-slide-plugin/wiki#user-content-introduction)
 * [Installation](https://github.com/UCF/ucf-vertical-slide-plugin/wiki#user-content-installation)
 * [Usage](https://github.com/UCF/ucf-vertical-slide-plugin/wiki#user-content-usage)
-   + Creating Sliders
-   + Displaying Sliders
+   + [Creating Slider](https://github.com/UCF/ucf-vertical-slide-plugin/wiki#creating-slider)
+   + [Displaying Slider](https://github.com/UCF/ucf-vertical-slide-plugin/wiki#displaying-slider)
 * [UI Behavior](https://github.com/UCF/ucf-vertical-slide-plugin/wiki#ui-behavior)
 * [Support and Contributions](https://github.com/UCF/ucf-vertical-slide-plugin/wiki#support-and-contributions)
 ## Introduction
@@ -24,17 +24,39 @@ To install the Vertical Slide Plugin, follow these steps:
 7. Run gulp watch to continuously watch changes to scss and js files. If you enabled BrowserSync in gulp-config.json, it will also reload your browser when plugin files change.
 
 ## Usage
-Creating Sliders
-To create sliders using the Vertical Slide Plugin, follow these steps:
+You can use this plugin to display a slider of people or locations. For better usability, ensure that you add images in PNG format with a transparent background.
+
+## Creating Slider
+To create the slider using the Vertical Slide Plugin, follow these steps:
 
 1. Navigate to the "Vertical Sliders" section in your WordPress dashboard.
 2. Add new sliders and fill out the fields for Image, Title, Subtitle, and Description.
+<img width="1621" alt="screenshot1" src="https://github.com/UCF/ucf-vertical-slide-plugin/assets/83763883/1e2c947b-a988-4b85-9ca0-a57437ee934d">
+<img width="1157" alt="Screenshot 2024-02-21 at 11 27 08 AM" src="https://github.com/UCF/ucf-vertical-slide-plugin/assets/83763883/dd76834b-5043-4b58-a0eb-ecc884c930d4">
 
-Displaying Sliders
+## Displaying Slider
 
-To display sliders on your website, use the provided shortcode [ucf_vertical_slide] with either the slider's slug or ID. The format for using the shortcode is as follows:
+To display the slider on your website, use the provided Shortcode [ucf_vertical_slide] with either the slider's slug or ID attribute. The format for using the Shortcode is as follows:
 
-* [ucf_vertical_slide slug="title of slider"] or [ucf_vertical_slide id="post-id"]
+```html 
+[ucf_vertical_slide slug="title-of-slider"] or [ucf_vertical_slide id="post-id"] 
+```
+- Forexample :
+<img width="1516" alt="Screenshot 2024-02-21 at 9 30 23 AM" src="https://github.com/UCF/ucf-vertical-slide-plugin/assets/83763883/1bb6d89c-941a-4f50-b379-2ad5f4441010">
+
+In this case, we can simply add a shortcode with either the ID or the slug:
+```html
+[ucf_vertical_slide slug="my-slider"] or [ucf_vertical_slide id="84110"]
+```
+* Note:
+If you provide both the ID and the slug, the slug will be skipped here.
+
+
+
+
+
+
+
 ## UI Behavior
 The Vertical Slide Plugin features intuitive UI behavior:
 
