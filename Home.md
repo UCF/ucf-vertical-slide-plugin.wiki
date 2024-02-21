@@ -10,7 +10,7 @@ Welcome to the [Vertical Slide Plugin](https://github.com/UCF/ucf-vertical-slide
 * [UI Behavior](https://github.com/UCF/ucf-vertical-slide-plugin/wiki#ui-behavior)
 * [Support and Contributions](https://github.com/UCF/ucf-vertical-slide-plugin/wiki#support-and-contributions)
 ## Introduction
-The Vertical Slide Plugin is a WordPress plugin designed to create sliders on the frontend of your website. It offers a custom post type feature for easy slider management and integrates seamlessly with Advanced Custom Fields Pro (ACF Pro) for enhanced functionality.
+The Vertical Slide Plugin is a WordPress plugin designed to create sliders on the frontend of your website. It offers a custom post type feature for easy slider management and integrates seamlessly with [Advanced Custom Fields Pro (ACF Pro)](https://www.advancedcustomfields.com/pro/) for enhanced functionality.
 
 ## Installation
 To install the Vertical Slide Plugin, follow these steps:
