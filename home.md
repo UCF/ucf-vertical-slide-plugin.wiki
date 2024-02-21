@@ -41,7 +41,7 @@ To display the slider on your website, use the provided Shortcode [ucf_vertical_
 ```html 
 [ucf_vertical_slide slug="title-of-slider"] or [ucf_vertical_slide id="post-id"] 
 ```
-- Forexample :
+- For example :
 <img width="1516" alt="Screenshot 2024-02-21 at 9 30 23 AM" src="https://github.com/UCF/ucf-vertical-slide-plugin/assets/83763883/1bb6d89c-941a-4f50-b379-2ad5f4441010">
 
 In this case, we can simply add a shortcode with either the ID or the slug:
